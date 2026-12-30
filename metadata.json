@@ -1,0 +1,6 @@
+{
+  "name": "Ganpati Jewellers",
+  "description": "Jewellery Management System for billing, inventory, khata, old gold exchange, payments, reports, and cloud backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
